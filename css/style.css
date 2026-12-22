@@ -1,0 +1,250 @@
+
+/* =========================
+   全体設定
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 48px 24px;
+    background-color: #f5f7fa;
+    color: #1e293b;
+    font-family: "Helvetica Neue", Arial,
+                 "Hiragino Kaku Gothic ProN",
+                 "Noto Sans JP", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   見出し
+========================= */
+
+h1 {
+    color: #142c43;
+    font-size: 30px;
+    letter-spacing: -0.5px;
+    margin: 0 0 8px;
+}
+
+h2 {
+    color: #142c43;
+    font-size: 24px;
+    margin-top: 24px;
+}
+
+h3 {
+    font-size: 16px;
+    margin-top: 32px;
+    margin-bottom: 16px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+}
+
+p {
+    margin: 12px 0;
+}
+
+
+/* =========================
+   コンテンツ領域
+========================= */
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   診断フォーム
+========================= */
+
+form {
+    background-color: #ffffff;
+    padding: 32px;
+    margin-top: 32px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+form h3:first-child {
+    border-top: none;
+    margin-top: 0;
+    padding-top: 0;
+}
+
+label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    margin-bottom: 8px;
+    border: 1px solid #dce2e8;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+label:hover {
+    background-color: #f0f4f8;
+}
+
+label:has(input:checked) {
+    background-color: #edf2f7;
+    border-color: #142c43;
+}
+
+input[type="radio"] {
+    accent-color: #142c43;
+    flex-shrink: 0;
+}
+
+form br {
+    display: none;
+}
+
+
+/* =========================
+   ボタン・リンク
+========================= */
+
+button {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    margin-top: 32px;
+    border: none;
+    border-radius: 5px;
+    background-color: #142c43;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #254963;
+}
+
+a {
+    color: #254963;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   診断結果
+========================= */
+
+.result-card {
+    padding: 32px;
+    margin-top: 24px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.result-title {
+    color: #142c43;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.score-item {
+    margin-bottom: 20px;
+}
+
+.score-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.score-track {
+    height: 10px;
+    background-color: #e2e8f0;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.score-bar {
+    height: 100%;
+    background-color: #142c43;
+    border-radius: 5px;
+}
+
+.note {
+    color: #64748b;
+    font-size: 12px;
+}
+
+
+/* =========================
+   診断履歴テーブル
+========================= */
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    font-size: 13px;
+}
+
+th,
+td {
+    padding: 14px;
+    border: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+th {
+    background-color: #142c43;
+    color: #ffffff;
+    white-space: nowrap;
+}
+
+tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+
+/* =========================
+   スマートフォン対応
+========================= */
+
+@media (max-width: 600px) {
+    body {
+        padding: 24px 16px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    form,
+    .result-card {
+        padding: 20px;
+    }
+
+    .result-title {
+        font-size: 24px;
+    }
+}
